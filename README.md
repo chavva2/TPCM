@@ -51,15 +51,6 @@ All paths below are relative to `Results/TPM_publication_criticality_v3_full_sui
 
 The main results include files named `validation_and_process_metrics_raw.csv`, `A0ABC_cycling_raw.csv`, `A0ABC_domain_summary.csv`, `vad_parameter_sweep_raw.csv`, and `phenomenological_profile_unperturbed.csv`. **Raw** files generally contain finer-grained records than **summary** files. Use the corresponding `scenario_set_used.csv` and run metadata to interpret them; do not assume that similarly named files from the two scenario sets are interchangeable.
 
-### Four ablation conditions
-
-- **A0:** Baseline oscillator frequencies with fixed coupling.
-- **A:** VAD-dependent frequencies with fixed coupling.
-- **B:** Baseline frequencies with adaptive cycling.
-- **C:** VAD-dependent frequencies with adaptive cycling.
-
-These comparisons help isolate the contributions of affect-dependent frequency changes and adaptive DMN–FPN coupling to simulated temporal organization.
-
 ## Software requirements
 
 The main Python script imports **NumPy**, **pandas**, and **Matplotlib**; it also supports analyses using **scikit-learn**. Use a dedicated Python environment and record package versions for an exact rerun.
@@ -113,23 +104,6 @@ For the representative Mindfulness figure, place `spyder_mindfulness_figure.py` 
 7. **Rerun if needed:** Execute the relevant mode of the main script, retaining run settings, random seeds, software versions, and generated metadata.
 
 The saved outputs are the intended reference for manuscript figures and reported statistics. Re-running stochastic simulations may not reproduce identical rows unless the original seeds, settings, code revision, and software environment are matched.
-
-## Scientific interpretation and limitations
-
-- The four oscillator populations are abstract proxies, not direct reconstructions of measured brain activity or functional connectivity.
-- Network phase-velocity measures should not be equated with neuroimaging activation.
-- The five RSE categories are theory-informed domains, not a validated exhaustive taxonomy.
-- VAD-informed classification and model selection can make original-scenario classification accuracy partly an internal-consistency measure rather than independent out-of-sample validation.
-- The external-rater analyses probe sensitivity to independently assigned inputs; temporal-pattern robustness and exact-label accuracy should be distinguished.
-- Entropy–complexity and phenomenological-index profiles characterize simulated quantities and do not establish corresponding biological biomarkers.
-
-## Reference and citation
-
-**Conceptual framework:** McNamara, P., and Grafman, J. (2024). *Advances in brain and religion studies: a review and synthesis of recent representative studies.* Frontiers in Human Neuroscience, 18, 1495565. https://doi.org/10.3389/fnhum.2024.1495565
-
-**Computational manuscript:** Chavva, V. R., Trivedi, H. P., Ansar, A., Barros, M. C., Uma, O., and McNamara, P. *A Computational and Neurophenomenological Model of Brain Mediation of Religious and Spiritual Experiences (RSEs).* Manuscript prepared for submission. Update this citation once the paper is published.
-
-For reproducibility, cite the paper and record the exact Git commit hash (`git rev-parse HEAD`) used to retrieve the code and data.
 
 ## Data use and contact
 
