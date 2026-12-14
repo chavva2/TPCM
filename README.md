@@ -3,7 +3,6 @@
 **Code, scenario ratings, and simulation outputs accompanying:**  
 *A Computational and Neurophenomenological Model of Brain Mediation of Religious and Spiritual Experiences (RSEs)*  
 **Authors:** Vishnuteja R. Chavva, Hemal P. Trivedi, Abdullah Ansar, Michael C. Barros, Ogonnaya Uma, and Patrick McNamara.  
-**Manuscript status:** Prepared for submission to *Frontiers in Human Neuroscience*; citation and DOI to be added after publication.
 
 ## Overview
 
