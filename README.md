@@ -60,33 +60,6 @@ The main results include files named `validation_and_process_metrics_raw.csv`, `
 
 These comparisons help isolate the contributions of affect-dependent frequency changes and adaptive DMN–FPN coupling to simulated temporal organization.
 
-## Downloading the complete data with Git LFS
-
-Several raw CSV files and the ZIP archive exceed GitHub's ordinary file-size recommendations or limits. They are stored using **Git Large File Storage (Git LFS)**. Install Git LFS before cloning or retrieving the data.
-
-On macOS with MacPorts:
-
-```bash
-sudo port install git-lfs
-git lfs install
-```
-
-Clone and retrieve the actual large-file contents:
-
-```bash
-git clone https://github.com/chavva2/TPCM.git
-cd TPCM
-git lfs pull
-```
-
-To confirm tracked large files:
-
-```bash
-git lfs ls-files
-```
-
-Downloading the repository as a ZIP from the GitHub website may not be equivalent to a Git LFS-enabled clone. If an expected CSV appears to contain a short `version https://git-lfs.github.com/spec/v1` pointer rather than data rows, run `git lfs pull`.
-
 ## Software requirements
 
 The main Python script imports **NumPy**, **pandas**, and **Matplotlib**; it also supports analyses using **scikit-learn**. Use a dedicated Python environment and record package versions for an exact rerun.
