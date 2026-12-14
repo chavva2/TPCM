@@ -1,0 +1,13 @@
+{
+  "test": "phenomenology",
+  "scenario_set": "original",
+  "integration_dt_seconds": 0.02,
+  "analysis_save_dt_seconds": 0.04,
+  "selected_lambda": 2.3,
+  "selected_C_GG": 2.1,
+  "N_G": 20,
+  "jobs": 12,
+  "feature_trials": 1000,
+  "weight_perturbations": 10000,
+  "perturbation_fraction": 0.25
+}

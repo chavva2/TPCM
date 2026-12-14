@@ -1,0 +1,22 @@
+{
+  "family": "validation",
+  "scenario_set": "new-rater",
+  "trials": 1000,
+  "n_values": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "lambda": 2.3000000000000003,
+  "C_GG": 2.0000000000000004,
+  "noise": false,
+  "dt": 0.02,
+  "save_dt": 0.04
+}

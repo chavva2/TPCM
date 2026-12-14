@@ -1,0 +1,11 @@
+{
+  "family": "features",
+  "scenario_set": "new-rater",
+  "trials": 1000,
+  "N_G": 20,
+  "lambda": 2.3000000000000003,
+  "C_GG": 2.0000000000000004,
+  "noise": false,
+  "dt": 0.02,
+  "save_dt": 0.04
+}

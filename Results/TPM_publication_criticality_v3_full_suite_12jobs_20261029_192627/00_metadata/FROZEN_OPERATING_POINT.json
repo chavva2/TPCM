@@ -1,0 +1,9 @@
+{
+  "lambda": 2.3000000000000003,
+  "C_GG": 2.0000000000000004,
+  "source": "criticality_selected_v2.json",
+  "applied_to": [
+    "original",
+    "new-rater"
+  ]
+}

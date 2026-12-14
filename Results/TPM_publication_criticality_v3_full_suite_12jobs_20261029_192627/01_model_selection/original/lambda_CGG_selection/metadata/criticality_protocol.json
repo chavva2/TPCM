@@ -1,0 +1,22 @@
+{
+  "T": 130.0,
+  "warm": 35.0,
+  "dt": 0.02,
+  "save_dt": 0.04,
+  "N_G": 20,
+  "minimum_dwell_seconds": 0.5,
+  "accuracy_floor": 0.9,
+  "domain_floor": 0.75,
+  "macro_accuracy_floor": 0.9,
+  "synchrony_band": [
+    0.3,
+    0.7
+  ],
+  "degenerate_fraction_max": 0.25,
+  "neighbor_fraction_min": 0.6,
+  "balanced_metastability_penalty": 0.25,
+  "search_seed_offset": 100000,
+  "fine_seed_offset": 200000,
+  "confirmation_seed_offset": 300000,
+  "scenario_set": "original"
+}

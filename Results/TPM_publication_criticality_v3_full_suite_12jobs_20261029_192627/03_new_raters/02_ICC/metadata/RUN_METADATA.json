@@ -1,0 +1,11 @@
+{
+  "test": "icc",
+  "scenario_set": "new-rater",
+  "integration_dt_seconds": 0.02,
+  "analysis_save_dt_seconds": 0.04,
+  "selected_lambda": 2.3,
+  "selected_C_GG": 2.1,
+  "N_G": 20,
+  "jobs": 12,
+  "ratings_csv": "/Users/vishnuchavva/Desktop/Neuro/Research/McNamara/new_rater_raw_ratings.csv"
+}

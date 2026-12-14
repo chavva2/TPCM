@@ -1,0 +1,13 @@
+{
+  "test": "ablation",
+  "scenario_set": "new-rater",
+  "integration_dt_seconds": 0.02,
+  "analysis_save_dt_seconds": 0.04,
+  "selected_lambda": 2.3,
+  "selected_C_GG": 2.1,
+  "N_G": 20,
+  "jobs": 12,
+  "ablation_trials": 1000,
+  "T": 150.0,
+  "warm": 40.0
+}

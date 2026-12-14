@@ -1,0 +1,42 @@
+{
+  "created": "2026-10-29T19:26:28.423896",
+  "tests": [
+    "criticality",
+    "icc",
+    "coupling",
+    "examples",
+    "process",
+    "robustness-vad",
+    "time-metrics",
+    "phenomenology",
+    "ablation",
+    "comparisons"
+  ],
+  "scenario_sets": [
+    "original",
+    "new-rater"
+  ],
+  "code_file": "tpm_master_publication_final_criticality_v3.py",
+  "integration_dt_seconds": 0.02,
+  "analysis_save_dt_seconds": 0.04,
+  "initial_lambda": 2.3,
+  "initial_C_GG": 2.1,
+  "classifier_version": "activation_rank_v2_rules_A2_B_C",
+  "classifier_thresholds": {
+    "myst_a": 0.71,
+    "myst_d": 0.31,
+    "myst_fpn_max": 0.15,
+    "myst_dmn_min": 0.25,
+    "dev_v_min": 0.5,
+    "dev_a_max": 0.7,
+    "dev_d_min": 0.45,
+    "char_d_high": 0.7,
+    "char_a_high": 0.8,
+    "char_d_with_high_a": 0.4,
+    "char_d_with_fpn": 0.7
+  },
+  "cache_reuse": false,
+  "production_lambda": 2.3000000000000003,
+  "production_C_GG": 2.0000000000000004,
+  "selection_scenario_set": "original"
+}

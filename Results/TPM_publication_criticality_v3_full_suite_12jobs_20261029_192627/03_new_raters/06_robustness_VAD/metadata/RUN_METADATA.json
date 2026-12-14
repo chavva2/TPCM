@@ -1,0 +1,25 @@
+{
+  "test": "robustness-vad",
+  "scenario_set": "new-rater",
+  "integration_dt_seconds": 0.02,
+  "analysis_save_dt_seconds": 0.04,
+  "selected_lambda": 2.3,
+  "selected_C_GG": 2.1,
+  "N_G": 20,
+  "jobs": 12,
+  "robust_trials": 1000,
+  "vad_trials": 100,
+  "vad_step": 0.1,
+  "n_values": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ]
+}

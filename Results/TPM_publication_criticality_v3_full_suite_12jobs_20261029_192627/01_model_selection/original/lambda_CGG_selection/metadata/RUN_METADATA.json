@@ -1,0 +1,13 @@
+{
+  "test": "criticality",
+  "scenario_set": "original",
+  "integration_dt_seconds": 0.02,
+  "analysis_save_dt_seconds": 0.04,
+  "selected_lambda": 2.3,
+  "selected_C_GG": 2.1,
+  "N_G": 20,
+  "jobs": 12,
+  "critical_trials": 15,
+  "selection_role": "primary model selection",
+  "application": "frozen pair used for original and new-rater analyses"
+}

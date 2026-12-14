@@ -1,0 +1,101 @@
+﻿scenario,rater,V,A,D
+Individual Prayer,He-Man,0.7,0.4,0.6
+Communal Prayer Worship,He-Man,0.7,0.7,0.6
+Remembrance,He-Man,0.6,0.5,0.6
+Community Service,He-Man,0.5,0.4,0.5
+Visiting Sacred Sites/Objects,He-Man,0.7,0.7,0.6
+Lexical/Conceptual Contemplation,He-Man,0.3,0.3,0.8
+Pragmatic/Ethical Contemplation,He-Man,-0.3,0.5,0.9
+Debate,He-Man,-0.4,0.5,0.9
+Lecture/Discussion,He-Man,0.4,0.4,0.8
+Meaning Making (Negative),He-Man,0.4,0.5,0.8
+Mindfulness,He-Man,0.5,0.2,0.3
+Sensory Immersion,He-Man,0.6,0.7,0.1
+Sensory Deprivation Tank,He-Man,0.4,0.1,0.1
+Repetitive Chanting Meditation,He-Man,0.6,0.4,0.3
+Drug Induced Ego Dissolution,He-Man,0.8,0.7,0.1
+Psychedelics,He-Man,0.8,0.8,0.2
+Nightmare,He-Man,-0.8,0.9,0.1
+Lucid dream,He-Man,0.7,0.7,0.8
+Supernatural Agent Visitation,He-Man,0.7,0.7,0.5
+Out of body/Near death experience,He-Man,0.6,0.7,0.3
+High Enthusiasm Preaching,He-Man,0.6,0.7,0.9
+Low Enthusiasm Preaching,He-Man,0.4,0.6,0.6
+Channeling,He-Man,0.6,0.8,0.3
+Ego dystonic perseverance,He-Man,0.4,0.8,0.6
+Supernatural powers display,He-Man,0.8,0.8,0.8
+Individual Prayer,Rumi,0.7,0.3,0.7
+Communal Prayer Worship,Rumi,0.7,0.7,0.6
+Remembrance,Rumi,0.6,0.5,0.4
+Community Service,Rumi,0.6,0.3,0.4
+Visiting Sacred Sites/Objects,Rumi,0.7,0.8,0.6
+Lexical/Conceptual Contemplation,Rumi,0.3,0.4,0.8
+Pragmatic/Ethical Contemplation,Rumi,-0.2,0.4,0.8
+Debate,Rumi,-0.5,0.6,0.8
+Lecture/Discussion,Rumi,0.3,0.4,0.8
+Meaning Making (Negative),Rumi,0.3,0.5,0.8
+Mindfulness,Rumi,0.6,0.2,0.3
+Sensory Immersion,Rumi,0.9,0.9,0.1
+Sensory Deprivation Tank,Rumi,0.4,0.1,0.1
+Repetitive Chanting Meditation,Rumi,0.4,0.5,0.2
+Drug Induced Ego Dissolution,Rumi,0.8,0.9,0.1
+Psychedelics,Rumi,0.8,0.8,0.1
+Nightmare,Rumi,-0.6,0.9,0.1
+Lucid dream,Rumi,0.6,0.7,0.8
+Supernatural Agent Visitation,Rumi,0.6,0.7,0.8
+Out of body/Near death experience,Rumi,0.4,0.8,0.1
+High Enthusiasm Preaching,Rumi,0.7,0.7,0.9
+Low Enthusiasm Preaching,Rumi,0.3,0.5,0.8
+Channeling,Rumi,0.8,0.8,0.3
+Ego dystonic perseverance,Rumi,0.4,0.5,0.8
+Supernatural powers display,Rumi,0.6,0.8,0.8
+Individual Prayer,OG,0.6,0.5,0.7
+Communal Prayer Worship,OG,0.8,0.6,0.5
+Remembrance,OG,0.5,0.3,0.4
+Community Service,OG,0.4,0.6,0.8
+Visiting Sacred Sites/Objects,OG,0.6,0.5,0.5
+Lexical/Conceptual Contemplation,OG,0.4,0.3,0.8
+Pragmatic/Ethical Contemplation,OG,-0.1,0.2,0.9
+Debate,OG,0.2,0.7,0.8
+Lecture/Discussion,OG,0.3,0.4,0.8
+Meaning Making (Negative),OG,-0.1,0.3,0.8
+Mindfulness,OG,0.4,0.2,0.3
+Sensory Immersion,OG,0.7,0.2,0.1
+Sensory Deprivation Tank,OG,0.6,0.1,0.2
+Repetitive Chanting Meditation,OG,0.3,0.2,0.2
+Drug Induced Ego Dissolution,OG,0.6,0.3,0.1
+Psychedelics,OG,0.8,0.3,0.1
+Nightmare,OG,-0.8,0.7,0.1
+Lucid dream,OG,0.4,0.7,0.5
+Supernatural Agent Visitation,OG,0.6,0.9,0.3
+Out of body/Near death experience,OG,0.5,0.8,0.1
+High Enthusiasm Preaching,OG,0.5,0.7,0.9
+Low Enthusiasm Preaching,OG,0.6,0.4,0.8
+Channeling,OG,0.4,0.8,0.6
+Ego dystonic perseverance,OG,0.5,0.6,0.7
+Supernatural powers display,OG,0.7,0.9,0.6
+Individual Prayer,Big Money Mike,0.7,0.4,0.6
+Communal Prayer Worship,Big Money Mike,0.8,0.7,0.3
+Remembrance,Big Money Mike,0.7,0.4,0.4
+Community Service,Big Money Mike,0.6,0.4,0.5
+Visiting Sacred Sites/Objects,Big Money Mike,0.7,0.7,0.4
+Lexical/Conceptual Contemplation,Big Money Mike,0.3,0.2,0.8
+Pragmatic/Ethical Contemplation,Big Money Mike,-0.2,0.2,0.9
+Debate,Big Money Mike,-0.5,0.3,0.8
+Lecture/Discussion,Big Money Mike,0.3,0.2,0.8
+Meaning Making (Negative),Big Money Mike,0.3,0.2,0.8
+Mindfulness,Big Money Mike,0.5,0.3,0.1
+Sensory Immersion,Big Money Mike,0.5,0.2,0.1
+Sensory Deprivation Tank,Big Money Mike,0.4,0.2,0.1
+Repetitive Chanting Meditation,Big Money Mike,0.5,0.2,0.1
+Drug Induced Ego Dissolution,Big Money Mike,0.5,0.4,0.2
+Psychedelics,Big Money Mike,0.4,0.8,0.3
+Nightmare,Big Money Mike,-0.7,0.9,0.1
+Lucid dream,Big Money Mike,0.6,0.7,0.5
+Supernatural Agent Visitation,Big Money Mike,0.7,0.7,0.4
+Out of body/Near death experience,Big Money Mike,0.3,0.7,0.4
+High Enthusiasm Preaching,Big Money Mike,0.7,0.8,0.8
+Low Enthusiasm Preaching,Big Money Mike,0.5,0.6,0.7
+Channeling,Big Money Mike,0.4,0.8,0.5
+Ego dystonic perseverance,Big Money Mike,0.3,0.8,0.6
+Supernatural powers display,Big Money Mike,0.5,0.8,0.7

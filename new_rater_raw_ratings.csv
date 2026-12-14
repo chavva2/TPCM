@@ -1,0 +1,101 @@
+﻿scenario,rater,V,A,D
+Sacred Viewing,Jonathan,0,0.5,0.4
+Sacred Viewing,Snell,0.8,0.8,0.5
+Sacred Viewing,Anoushka,0.8,0.5,0.4
+Sacred Viewing,Richard,0.9,0.9,0.9
+Circumambulation,Jonathan,0.4,0.3,0.65
+Circumambulation,Snell,0.5,0.3,0.9
+Circumambulation,Anoushka,0.8,0.5,0.4
+Circumambulation,Richard,0.5,0,0.9
+Spontaneous Crying,Jonathan,0.6,0.75,0.2
+Spontaneous Crying,Snell,0.9,0.9,0.1
+Spontaneous Crying,Anoushka,0.9,0.8,0.1
+Spontaneous Crying,Richard,0.9,0.9,0
+Somatic Devotion,Jonathan,0,0.5,0.5
+Somatic Devotion,Snell,0.8,0.5,0.9
+Somatic Devotion,Anoushka,0.8,0.6,0.6
+Somatic Devotion,Richard,0.3,0.1,0.9
+Bliss-like States,Jonathan,0.85,0.8,0.25
+Bliss-like States,Snell,0.9,0.7,0.5
+Bliss-like States,Anoushka,0.9,0.7,0.5
+Bliss-like States,Richard,0.9,0.3,0.3
+Revelatory Insight,Jonathan,0.8,0.9,0.5
+Revelatory Insight,Snell,0.9,0.9,0
+Revelatory Insight,Anoushka,0.9,0.6,0.7
+Revelatory Insight,Richard,0.9,0.9,0.9
+Conceptual/Contextual Revelation,Jonathan,0.3,0.9,0.5
+Conceptual/Contextual Revelation,Snell,0.7,0.7,0.7
+Conceptual/Contextual Revelation,Anoushka,0.8,0.5,0.7
+Conceptual/Contextual Revelation,Richard,0.9,0.9,0.1
+Integration,Jonathan,0.7,0.4,0.85
+Integration,Snell,0.8,0.5,0.9
+Integration,Anoushka,0.8,0.3,0.8
+Integration,Richard,0,0.3,0.9
+Contemplative Textual Transcription,Jonathan,0.55,0.2,0.8
+Contemplative Textual Transcription,Snell,0.9,0.5,0.7
+Contemplative Textual Transcription,Anoushka,0.7,0.2,0.7
+Contemplative Textual Transcription,Richard,0.7,0.6,0.9
+Austerity-based Insight,Jonathan,0.5,0.4,0.6
+Austerity-based Insight,Snell,0.8,0.9,0.7
+Austerity-based Insight,Anoushka,0.7,0.7,0.7
+Austerity-based Insight,Richard,0.8,0.8,0.4
+Eliminative Absorption,Jonathan,0.3,0.5,0.15
+Eliminative Absorption,Snell,0.5,0.8,0.9
+Eliminative Absorption,Anoushka,0.8,0.7,0.1
+Eliminative Absorption,Richard,0.4,0.1,0.9
+Nature/Environmental Absorption,Jonathan,0.7,0.4,0.3
+Nature/Environmental Absorption,Snell,0.9,0.9,0.5
+Nature/Environmental Absorption,Anoushka,0.9,0.5,0.2
+Nature/Environmental Absorption,Richard,0.8,0.4,0.9
+Timeless Absorption,Jonathan,0.2,0.7,0.1
+Timeless Absorption,Snell,0.9,0.9,0
+Timeless Absorption,Anoushka,0.8,0.5,0.2
+Timeless Absorption,Richard,0.7,0.2,0.9
+Agentive Absorption,Jonathan,0,0.5,0.2
+Agentive Absorption,Snell,-0.5,0.5,0
+Agentive Absorption,Anoushka,0.7,0.7,0
+Agentive Absorption,Richard,0.7,0.5,0
+Awareness Absorption,Jonathan,0.6,0.7,0.3
+Awareness Absorption,Snell,0.7,0.9,0.2
+Awareness Absorption,Anoushka,0.9,0.7,0.1
+Awareness Absorption,Richard,0.3,0.8,0.2
+Sense Presence,Jonathan,-0.25,0.85,0.25
+Sense Presence,Snell,-0.9,0.7,0
+Sense Presence,Anoushka,0.2,0.7,0.3
+Sense Presence,Richard,0.7,0.8,0.1
+Auditory Revelation,Jonathan,0,0.7,0.4
+Auditory Revelation,Snell,0.9,0.9,0
+Auditory Revelation,Anoushka,0.5,0.7,0.3
+Auditory Revelation,Richard,0.8,0.9,0
+Life Review,Jonathan,-0.3,0.8,0.25
+Life Review,Snell,0.9,0.9,0
+Life Review,Anoushka,0.3,0.7,0.4
+Life Review,Richard,0.8,0.9,0
+Synchronicity/REM-Based (Creative) Meaning,Jonathan,0.1,0.9,0.1
+Synchronicity/REM-Based (Creative) Meaning,Snell,0.8,0.8,0.5
+Synchronicity/REM-Based (Creative) Meaning,Anoushka,0.6,0.6,0.5
+Synchronicity/REM-Based (Creative) Meaning,Richard,0.9,0.8,0
+Astral Travel,Jonathan,0.2,0.8,0.8
+Astral Travel,Snell,0.9,0.9,0.2
+Astral Travel,Anoushka,0.8,0.9,0.2
+Astral Travel,Richard,0.9,0.9,0.9
+Empowered Utterance,Jonathan,0.7,0.5,0.5
+Empowered Utterance,Snell,0.9,0.9,0.5
+Empowered Utterance,Anoushka,0.9,0.8,0.9
+Empowered Utterance,Richard,0.9,0.9,0.9
+Led Collective Fervor,Jonathan,0.75,0.85,0.85
+Led Collective Fervor,Snell,0.5,0.6,0.8
+Led Collective Fervor,Anoushka,0.9,0.9,0.8
+Led Collective Fervor,Richard,0.9,0.9,0.2
+Warning Impulse,Jonathan,-0.2,0.85,0.65
+Warning Impulse,Snell,0.2,0.2,0.9
+Warning Impulse,Anoushka,-0.3,0.9,0.8
+Warning Impulse,Richard,0.1,0.8,0.4
+Mandated Calling,Jonathan,0.1,0.75,0.7
+Mandated Calling,Snell,0.9,0.5,0.2
+Mandated Calling,Anoushka,0.2,0.9,0.1
+Mandated Calling,Richard,0.8,0.9,0.1
+Transmitted Blessing,Jonathan,-0.4,0.7,0.6
+Transmitted Blessing,Snell,0.9,0.9,0.2
+Transmitted Blessing,Anoushka,0.9,0.7,0.8
+Transmitted Blessing,Richard,0.8,0.8,0.5

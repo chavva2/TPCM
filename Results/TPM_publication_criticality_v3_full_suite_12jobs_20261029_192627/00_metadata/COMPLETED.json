@@ -1,0 +1,20 @@
+{
+  "completed": true,
+  "tests": [
+    "criticality",
+    "icc",
+    "coupling",
+    "examples",
+    "process",
+    "robustness-vad",
+    "time-metrics",
+    "phenomenology",
+    "ablation",
+    "comparisons"
+  ],
+  "scenario_sets": [
+    "original",
+    "new-rater"
+  ],
+  "finished": "2026-10-30T12:54:12.315739"
+}

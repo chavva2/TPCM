@@ -1,0 +1,32 @@
+[
+  {
+    "dimension": "V",
+    "n_scenarios": 25,
+    "n_raters": 4,
+    "MS_scenarios": 0.2431291666666667,
+    "MS_raters": 0.9654666666666666,
+    "MS_error": 0.08661250000000001,
+    "ICC_2_1_absolute_single": 0.24319564935905738,
+    "ICC_2_k_absolute_average": 0.5624363658142181
+  },
+  {
+    "dimension": "A",
+    "n_scenarios": 25,
+    "n_raters": 4,
+    "MS_scenarios": 0.11249999999999998,
+    "MS_raters": 0.03082499999999992,
+    "MS_error": 0.03464444444444445,
+    "ICC_2_1_absolute_single": 0.360739291598023,
+    "ICC_2_k_absolute_average": 0.6929904808999875
+  },
+  {
+    "dimension": "D",
+    "n_scenarios": 25,
+    "n_raters": 4,
+    "MS_scenarios": 0.21885833333333327,
+    "MS_raters": 0.01343333333333338,
+    "MS_error": 0.06503055555555556,
+    "ICC_2_1_absolute_single": 0.3791715166039027,
+    "ICC_2_k_absolute_average": 0.7095559029290417
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "baseline_full_diagonal": false,
+  "mean_perturbed_full_diagonal": false,
+  "n_perturbations": 10000,
+  "perturbation_fraction": 0.25,
+  "n_preserving_full_diagonal": 0,
+  "pct_preserving_full_diagonal": 0.0,
+  "seed": 1
+}

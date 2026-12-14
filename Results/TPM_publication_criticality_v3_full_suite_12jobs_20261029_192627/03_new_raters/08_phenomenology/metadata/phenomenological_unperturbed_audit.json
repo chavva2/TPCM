@@ -1,0 +1,54 @@
+{
+  "normalized_by_absolute_weight": true,
+  "six_terms_each": true,
+  "diagonal_dominant": false,
+  "row_argmax": [
+    "I_Dev",
+    "I_Char",
+    "I_Mys",
+    "I_Mys",
+    "I_Char"
+  ],
+  "weights": {
+    "I_Dev": {
+      "A_DMN": 1.25,
+      "R_DMN": 1.0,
+      "A_SN": 0.5,
+      "A_FPN": 0.5,
+      "switch_rate": 0.75,
+      "A_VN": -0.5
+    },
+    "I_Doc": {
+      "A_FPN": 1.0,
+      "R_FPN": 1.0,
+      "C_FPN": 0.5,
+      "A_DMN": -0.75,
+      "A_VN": -0.75,
+      "M_SN": -0.5
+    },
+    "I_Mys": {
+      "A_FPN": -1.25,
+      "R_FPN": -1.0,
+      "switch_rate": -1.0,
+      "dwell_balance": 0.75,
+      "M_DMN": -0.5,
+      "C_DMN": -0.5
+    },
+    "I_Vis": {
+      "A_VN": 1.5,
+      "R_VN": 1.0,
+      "C_VN": 1.0,
+      "M_VN": 1.0,
+      "A_FPN": -0.75,
+      "C_SN": -0.75
+    },
+    "I_Char": {
+      "A_SN": 1.25,
+      "M_SN": 1.0,
+      "C_SN": 1.0,
+      "A_FPN": 0.75,
+      "C_FPN": 0.5,
+      "A_VN": 0.25
+    }
+  }
+}
